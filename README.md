@@ -2,6 +2,8 @@
 
 **A farmer asks a question in their own language and gets answers that Kisan Call Centre (KCC) experts have already given to other farmers, plus the government schemes that fit their need.**
 
+**Live demo:** https://krishi-khoj.streamlit.app/
+
 Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). **Param 2 Embedding is the only AI model in this product.**
 
 ## Problem
