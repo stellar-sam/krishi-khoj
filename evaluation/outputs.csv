@@ -1,0 +1,641 @@
+﻿id,lang,query,system,rank,score,result,crop,relevant
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,param2,1,0.8149,Wheat leaf is yellowing?,Wheat,1
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,param2,2,0.8085,Information regarding how to control yellowness in lower leaves of wheat?,Wheat,1
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,param2,3,0.7959,TELL ME CONTROL OF LEAF YELLOW IN WHEAT,Wheat,1
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,param2,4,0.7909,BITTER GOURD LEAFS BECOME YELLOW WHAT TO DO,Bitter Gourd,0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,param2,5,0.7893,Information about control of yellowing leaf in Paddy crop?,Paddy (Dhan),0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,bm25,3,0.0,information about banana plant availability,Banana,0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H1,Hindi,गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,param2,1,0.7872,Farmer wants to know information about How to control root insects in paddy  crop?,Paddy (Dhan),0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,param2,2,0.7797,farmer want to know information about how to control stem borer in paddy?,Paddy (Dhan),1
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,param2,3,0.7791,plz tell me control of termites in paddy,Paddy (Dhan),0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,param2,4,0.7761,Farmer want to know information about how to control stem  borer in paddy crop?,Paddy (Dhan),0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,param2,5,0.7761,Farmer want to know information about how to control stem borer in paddy crop?,Paddy (Dhan),1
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,bm25,3,0.0,information about banana plant availability,Banana,0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H2,Hindi,धान में तना छेदक कीट का इलाज बताइए,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,param2,1,0.7893,Farmer wants to know about control of Sheath blight Disease in Paddy?,Paddy (Dhan),1
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,param2,2,0.7825,Asked about bacterial leaf blight management in paddy ( Spray by Copper Oxy Chloride is with Mancozeb),Paddy (Dhan),0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,param2,3,0.7823,Farmer need information regarding control measures of sheath blight disease in paddy crop?,Paddy (Dhan),1
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,param2,4,0.7803,Dhaan ki fasal me sheath blight rokne ke lie kya kare ...?,Paddy (Dhan),1
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,param2,5,0.7783,Information about Sheath blight disease Control in paddy crop?,Paddy (Dhan),1
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,bm25,3,0.0,information about banana plant availability,Banana,0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H3,Hindi,धान में शीथ ब्लाइट रोग की दवा,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,param2,1,0.7465,--How to prevent spotted or pink bollworm or hairy bollworm in cotton?,Paddy (Dhan),0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,param2,2,0.7317,How to prevent spotted and pink bollworm or hairy bollworm (katra) in cotton?,Cotton (Kapas),1
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,param2,3,0.693,Information regarding control of pink bollworm in cotton?,Cotton (Kapas),1
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,param2,4,0.6889,Information regarding control of pink bollworm in cotton ?,Cotton (Kapas),1
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,param2,5,0.6879,COTTON PINK BOLL WORM CONTROL MANAGEMENT,Cotton (Kapas),1
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,bm25,3,0.0,information about banana plant availability,Banana,0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H4,Hindi,कपास में गुलाबी सुंडी कैसे रोकें,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H5,Hindi,सरसों में माहू कीट लग गया है,param2,1,0.822,insect infestation in mustard,Mustard,0
+H5,Hindi,सरसों में माहू कीट लग गया है,param2,2,0.8144,Insect problem in mustard?,Mustard,0
+H5,Hindi,सरसों में माहू कीट लग गया है,param2,3,0.8071,problem of insects in mustard crop ?,Mustard,0
+H5,Hindi,सरसों में माहू कीट लग गया है,param2,4,0.8034,Chewing pest attack in mustard .,Mustard,0
+H5,Hindi,सरसों में माहू कीट लग गया है,param2,5,0.7979,Farmer want to information about sucking pest in mustard crop?,Mustard,1
+H5,Hindi,सरसों में माहू कीट लग गया है,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H5,Hindi,सरसों में माहू कीट लग गया है,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H5,Hindi,सरसों में माहू कीट लग गया है,bm25,3,0.0,information about banana plant availability,Banana,0
+H5,Hindi,सरसों में माहू कीट लग गया है,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H5,Hindi,सरसों में माहू कीट लग गया है,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,param2,1,0.8266,wilting of tomato plant,Others,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,param2,2,0.8253,TOMATO DAMPING OFF,Tomato,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,param2,3,0.8149,Wilting disease in tomato.,Tomato,1
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,param2,4,0.8107,Damping off in tomato,Tomato,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,param2,5,0.8097,"ASKING ABOUT WILTING, DRYING UP AND STEM ROT IN TOTAMTO SEEDLINGS",Tomato,1
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,bm25,3,0.0,information about banana plant availability,Banana,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H6,Hindi,टमाटर के पौधे मुरझा रहे हैं,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,param2,1,0.79,control of fruit borer in brinjal crop?,Brinjal,1
+H7,Hindi,बैंगन में फल छेदक का उपचार,param2,2,0.7866,Asking about control measure of fruit fly,Bitter Gourd,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,param2,3,0.7851,how to control fruit borer in tomato ?,Tomato,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,param2,4,0.7819,for controlling Fruit borer in Cucumber,Cucumber,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,param2,5,0.7797,Rhizome treatment in banana to control rhizome weevil and pseudostem weevil,Banana,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,bm25,3,0.0,information about banana plant availability,Banana,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H7,Hindi,बैंगन में फल छेदक का उपचार,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,param2,1,0.7442,Purple blotch in Onion,Onion,1
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,param2,2,0.743,purple bleach problem in onion ..?,Onion,1
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,param2,3,0.7388,leaf becomes yellow,Onion,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,param2,4,0.7381,pepper ash colouration on leaves,Pepper,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,param2,5,0.7366,pyaj me pattiyo par kale rang ka powder jama hai kay kare,Onion,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,bm25,3,0.0,information about banana plant availability,Banana,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H8,Hindi,प्याज की पत्तियों पर बैंगनी धब्बे,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,param2,1,0.7969,Prevention of scorching disease,Potato,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,param2,2,0.7691,Prevention from wilt,Brinjal,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,param2,3,0.7636,farmer want to know information about how to control fungal attack in Garlic ?,Garlic,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,param2,4,0.7624,farmer want to know information about How to control of fungal attack in garlic crop ?,Garlic,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,param2,5,0.7621,farmer want to know information about how to control fungal attack in   garlic ?,Garlic,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,bm25,3,0.0,information about banana plant availability,Banana,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H9,Hindi,आलू में झुलसा रोग से बचाव,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H10,Hindi,चने में उकठा रोग,param2,1,0.7526,Query about fungal disease in chilli.,Chillies,0
+H10,Hindi,चने में उकठा रोग,param2,2,0.7463,Fusarium wilt disease in chilli,Others,0
+H10,Hindi,चने में उकठा रोग,param2,3,0.7441,fungal infection in roots of chilly,Chillies,0
+H10,Hindi,चने में उकठा रोग,param2,4,0.7439,Viral diseases chillies,Chillies,0
+H10,Hindi,चने में उकठा रोग,param2,5,0.7431,Matar ki phasal me tana galan rog lag raha hai ?,Pea (Vegetable),0
+H10,Hindi,चने में उकठा रोग,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H10,Hindi,चने में उकठा रोग,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H10,Hindi,चने में उकठा रोग,bm25,3,0.0,information about banana plant availability,Banana,0
+H10,Hindi,चने में उकठा रोग,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H10,Hindi,चने में उकठा रोग,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,param2,1,0.815,regarding herbicide recommended for wheat crop?,Wheat,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,param2,2,0.8099,weed control in wheat crop ?,Wheat,1
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,param2,3,0.808,tell me weed control of wheat,Wheat,1
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,param2,4,0.8047,Weed control measures in Wheat?,Wheat,1
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,param2,5,0.8028,Weed control in wheat,Wheat,1
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,bm25,3,0.0,information about banana plant availability,Banana,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H11,Hindi,गेहूं में खरपतवार नाशक कौन सा डालें,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,param2,1,0.8432,urea ka spray kitne % ka kre,Wheat,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,param2,2,0.8383,chari me urea ka kitna spray kare,fodder sorghum,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,param2,3,0.8307,urea dose in wheat crop?,Wheat,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,param2,4,0.8193,urea dose in spray,Wheat,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,param2,5,0.8187,urea dose in paddy crop,Paddy (Dhan),1
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,bm25,3,0.0,information about banana plant availability,Banana,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H12,Hindi,धान में यूरिया कितना डालना चाहिए प्रति एकड़,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,param2,1,0.8095,Tell how to use nano urea in wheat crop ?,Wheat,1
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,param2,2,0.7866,Information regarding Nano Urea instructions and  dose / acre ?,Wheat,1
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,param2,3,0.7798,query about uses of nano urea,Triticale,1
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,param2,4,0.7594,Information regarding dose of nano urea in potato?,Potato,1
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,param2,5,0.7572,information regarding dose of Nano urea in  wheat crop ?,Wheat,1
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,bm25,3,0.0,information about banana plant availability,Banana,0
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H13,Hindi,नैनो यूरिया कैसे इस्तेमाल करें,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,param2,1,0.8079,Farmer  wants  to know information about varieties of soybean?,Soybean (bhat),1
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,param2,2,0.7989,Varieties of Soya bean for Kharif season,Soybean (bhat),1
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,param2,3,0.7948,FARMER ASKED QUERY ON VARIETIES OF SOYBEAN,Soybean (bhat),1
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,param2,4,0.7926,FARMER ASKED ABOUT VARIETIES OF SOYABEAN ?,Soybean (bhat),1
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,param2,5,0.7914,Farmer want to know information about variety  of Soybean crop ?,Soybean (bhat),1
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,bm25,3,0.0,information about banana plant availability,Banana,0
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H14,Hindi,सोयाबीन की अच्छी किस्म कौन सी है,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H15,Hindi,गेहूं की बुवाई का सही समय,param2,1,0.8623,Time of sowing in wheat?,Wheat,1
+H15,Hindi,गेहूं की बुवाई का सही समय,param2,2,0.8591,Farmer wants to know information about sowing time of wheat crop?,Wheat,1
+H15,Hindi,गेहूं की बुवाई का सही समय,param2,3,0.854,BEST SOWING TIME OF WHEAT INFORMATION,Wheat,1
+H15,Hindi,गेहूं की बुवाई का सही समय,param2,4,0.8459,Information regarding sowing time of wheat,Wheat,1
+H15,Hindi,गेहूं की बुवाई का सही समय,param2,5,0.8406,PLS. TELL ME TIMLY SOWING OF WHEAT,Wheat,1
+H15,Hindi,गेहूं की बुवाई का सही समय,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H15,Hindi,गेहूं की बुवाई का सही समय,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H15,Hindi,गेहूं की बुवाई का सही समय,bm25,3,0.0,information about banana plant availability,Banana,0
+H15,Hindi,गेहूं की बुवाई का सही समय,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H15,Hindi,गेहूं की बुवाई का सही समय,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,param2,1,0.7816,chillies  in leaf curl,Chillies,1
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,param2,2,0.7771,leaf curling in chillies,Chillies,1
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,param2,3,0.7769,Leaf curling in chillies,Chillies,1
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,param2,4,0.7758,Leaf curling in chilies,Chillies,1
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,param2,5,0.7747,Leaf curling and crinkling in Chilly,Chillies,1
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,bm25,3,0.0,information about banana plant availability,Banana,0
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H16,Hindi,मिर्च की पत्तियां मुड़ रही हैं,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H17,Hindi,गन्ने में दीमक लग गई है,param2,1,0.7739,TERMITE DAMAGE IN GUAVA.,Guava,0
+H17,Hindi,गन्ने में दीमक लग गई है,param2,2,0.772,Sucking pest infestation in Bitter gourd,Bitter Gourd,0
+H17,Hindi,गन्ने में दीमक लग गई है,param2,3,0.7676,FARMER ASKED ABOUT ATTACK OF SUCKING PEST ON GUAVA CROP ?,Guava,0
+H17,Hindi,गन्ने में दीमक लग गई है,param2,4,0.7669,cutworm insect in guava tree?,Guava,0
+H17,Hindi,गन्ने में दीमक लग गई है,param2,5,0.7665,INSECT PROBLEM IN GUAVA?,Guava,0
+H17,Hindi,गन्ने में दीमक लग गई है,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H17,Hindi,गन्ने में दीमक लग गई है,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H17,Hindi,गन्ने में दीमक लग गई है,bm25,3,0.0,information about banana plant availability,Banana,0
+H17,Hindi,गन्ने में दीमक लग गई है,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H17,Hindi,गन्ने में दीमक लग गई है,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H18,Hindi,भैंस दूध कम दे रही है,param2,1,0.7754,ASKING ABOUT TREATMENT OF LOW MILK PRODUCTION IN COW.,"Bovine(Cow,Buffalo)",1
+H18,Hindi,भैंस दूध कम दे रही है,param2,2,0.7651,Need information related to less milk yield in buffalo,"Bovine(Cow,Buffalo)",1
+H18,Hindi,भैंस दूध कम दे रही है,param2,3,0.7642,milk reading variation,"Bovine(Cow,Buffalo)",1
+H18,Hindi,भैंस दूध कम दे रही है,param2,4,0.759,Query regarding blood tinge milk  production,"Bovine(Cow,Buffalo)",1
+H18,Hindi,भैंस दूध कम दे रही है,param2,5,0.7558,ek hafte ki bacchiya ko khooni dast ho rahe hai. Kya kare?,"Bovine(Cow,Buffalo)",0
+H18,Hindi,भैंस दूध कम दे रही है,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H18,Hindi,भैंस दूध कम दे रही है,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H18,Hindi,भैंस दूध कम दे रही है,bm25,3,0.0,information about banana plant availability,Banana,0
+H18,Hindi,भैंस दूध कम दे रही है,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H18,Hindi,भैंस दूध कम दे रही है,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,param2,1,0.7774,ek hafte ki bacchiya ko khooni dast ho rahe hai. Kya kare?,"Bovine(Cow,Buffalo)",0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,param2,2,0.7741,QUERY REGARDING  A CALF SHOWING DRIBBLING OF SALIVA FROM  SUSPECTED TO BE POISONING,"Bovine(Cow,Buffalo)",0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,param2,3,0.7713,Regarding lumpy skin disease ?,"Bovine(Cow,Buffalo)",0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,param2,4,0.7692,DISEASE PROBLE IN COW,"Bovine(Cow,Buffalo)",0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,param2,5,0.7688,tell me about disease in cow,"Bovine(Cow,Buffalo)",0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,bm25,3,0.0,information about banana plant availability,Banana,0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H19,Hindi,गाय को खुरपका मुंहपका रोग,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H20,Hindi,मूंगफली में टिक्का रोग,param2,1,0.766,Farmer wants to know about Control of Tikka Disease in Groundnut?,Groundnut (pea nut/mung phalli),1
+H20,Hindi,मूंगफली में टिक्का रोग,param2,2,0.752,FARMER ASKED QUERY ON  TIKKA LKEAF SPOTS DISEASE CONTROL IN GROUND NUT,Groundnut (pea nut/mung phalli),1
+H20,Hindi,मूंगफली में टिक्का रोग,param2,3,0.7513,FARMER ASKED QUERY ON TIKKA LEAF SPOT IN GROUNDNUT,Groundnut (pea nut/mung phalli),1
+H20,Hindi,मूंगफली में टिक्का रोग,param2,4,0.749,TELL ME FRUITS DISEASE IN MANGO .,Mango,0
+H20,Hindi,मूंगफली में टिक्का रोग,param2,5,0.7467,Information regarding how to control of tikka disease in groundnut ?,Groundnut (pea nut/mung phalli),1
+H20,Hindi,मूंगफली में टिक्का रोग,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H20,Hindi,मूंगफली में टिक्का रोग,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H20,Hindi,मूंगफली में टिक्का रोग,bm25,3,0.0,information about banana plant availability,Banana,0
+H20,Hindi,मूंगफली में टिक्का रोग,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H20,Hindi,मूंगफली में टिक्का रोग,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,param2,1,0.6133,Information about DAP?,Others,1
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,param2,2,0.5816,Asked about DAP spray for paddy,Paddy (Dhan),1
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,param2,3,0.5812,Information regarding use of DAP during wheat sowing ?,Wheat,1
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,param2,4,0.5797,information regarding application of DAP in wheat crop?,Wheat,1
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,param2,5,0.5778,REGARDING APPLICATION OF dap IN WHEAT CROP.,Wheat,1
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,bm25,3,0.0,information about banana plant availability,Banana,0
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+H30,Hindi,डीएपी की जगह क्या डाल सकते हैं,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+R1,Hinglish,gehu me peela pan aa raha hai,param2,1,0.7208,pyaj me pattiyo par kale rang ka powder jama hai kay kare,Onion,0
+R1,Hinglish,gehu me peela pan aa raha hai,param2,2,0.7115,gehu me patti pili pad rahi hai,Wheat,0
+R1,Hinglish,gehu me peela pan aa raha hai,param2,3,0.7028,pyaj me patti safad ho rahi hai,Onion,0
+R1,Hinglish,gehu me peela pan aa raha hai,param2,4,0.6998,gehu me patti pad rahi hai,Wheat,0
+R1,Hinglish,gehu me peela pan aa raha hai,param2,5,0.6956,chachida me patti pile pad rahe hai,Snake Gourd,0
+R1,Hinglish,gehu me peela pan aa raha hai,bm25,1,19.2606,baigan me fool nahi aa rahe hai,Brinjal,0
+R1,Hinglish,gehu me peela pan aa raha hai,bm25,2,18.443,gehu me patti pad rahi hai,Wheat,0
+R1,Hinglish,gehu me peela pan aa raha hai,bm25,3,17.7293,aam me kala spot ban raha hai,Mango,0
+R1,Hinglish,gehu me peela pan aa raha hai,bm25,4,17.7293,gehu me patti pili pad rahi hai,Wheat,0
+R1,Hinglish,gehu me peela pan aa raha hai,bm25,5,17.0688,GEHU ME SICHAAI KYA KAR SAKTE HAI ABHI,Wheat,0
+R2,Hinglish,dhan me tana chedak ki dawai,param2,1,0.6958,dhan me motha ke liye kya dale,Paddy (Dhan),0
+R2,Hinglish,dhan me tana chedak ki dawai,param2,2,0.6845,query on Dhanuka Decide in chilli,Chillies,0
+R2,Hinglish,dhan me tana chedak ki dawai,param2,3,0.682,dhan me stem par dabbe ho rahe hai,Paddy (Dhan),0
+R2,Hinglish,dhan me tana chedak ki dawai,param2,4,0.6817,Asking about dhaincha seed rate,Dhaincha,0
+R2,Hinglish,dhan me tana chedak ki dawai,param2,5,0.6759,ASKED ABOUT TO INSECT CONTROL IN DHAINCHA,Dhaincha,0
+R2,Hinglish,dhan me tana chedak ki dawai,bm25,1,16.9042,Matar ki phasal me tana galan rog lag raha hai ?,Pea (Vegetable),0
+R2,Hinglish,dhan me tana chedak ki dawai,bm25,2,11.8172,matar ki fasal me galan ki samshya ?>,Pea (Vegetable),0
+R2,Hinglish,dhan me tana chedak ki dawai,bm25,3,11.3811,Dhan ki phasal me jad galan rog lag raha hai ?,Paddy (Dhan),0
+R2,Hinglish,dhan me tana chedak ki dawai,bm25,4,11.037,"dhan ki PR113,PR-121 variety ki jankari leni hai",Paddy (Dhan),0
+R2,Hinglish,dhan me tana chedak ki dawai,bm25,5,10.574,aalu ki purani patti me baigni lal rang ki ho rahi hai,Potato,0
+R3,Hinglish,kapas me gulabi sundi,param2,1,0.6078,GANNE ME SULPHER KI KITNI MATRA DALTE HAI,Sugarcane (Noble Cane),0
+R3,Hinglish,kapas me gulabi sundi,param2,2,0.6072,GURHAL ME JHULSA LAGA HAI AUR SAFED HO RAHI HAI,Hibiscus (Gurhal),0
+R3,Hinglish,kapas me gulabi sundi,param2,3,0.598,REDDENING ON COTTON ?,Cotton (Kapas),0
+R3,Hinglish,kapas me gulabi sundi,param2,4,0.5947,sucking pest in cotyon,Cotton (Kapas),0
+R3,Hinglish,kapas me gulabi sundi,param2,5,0.5927,ganne me nai patti safad pad rahi hai,Sugarcane (Noble Cane),0
+R3,Hinglish,kapas me gulabi sundi,bm25,1,9.1243,how to control sundi in tomato ?,Tomato,0
+R3,Hinglish,kapas me gulabi sundi,bm25,2,8.4445,INFORMATION REGARDING TO SUNDI CONTROL IN MUSTARD ?,Brown Sarson,0
+R3,Hinglish,kapas me gulabi sundi,bm25,3,8.1412,Information regarding the sundi control in paddy crop,Paddy (Dhan),0
+R3,Hinglish,kapas me gulabi sundi,bm25,4,7.8589,Information regarding control of termite and sundi  in pea ?,Pea (Vegetable),0
+R3,Hinglish,kapas me gulabi sundi,bm25,5,7.3275,TELL ME VARIETY IN COTTON .,Cotton (Kapas),0
+R4,Hinglish,sarso me mahu keet,param2,1,0.7002,Sarso ki fasal me madhumakkhi lagi hai eske liye kya kare ?,Mustard,0
+R4,Hinglish,sarso me mahu keet,param2,2,0.6945,Sarso ki jad gal rahi roktham ke bare jankari de ?,Mustard,0
+R4,Hinglish,sarso me mahu keet,param2,3,0.674,TELL ME CONTROL SUKING PEST IN MANGO.,Mango,0
+R4,Hinglish,sarso me mahu keet,param2,4,0.6728,Sarso ke paodhe ki achhi viridhi ke bare me jankari.....?,Mustard,0
+R4,Hinglish,sarso me mahu keet,param2,5,0.6697,Insect problem in sagoan?,Sagoan,0
+R4,Hinglish,sarso me mahu keet,bm25,1,10.503,Sarso ke paodhe ki achhi viridhi ke bare me jankari.....?,Mustard,0
+R4,Hinglish,sarso me mahu keet,bm25,2,10.1723,Madhua Keet In gurhal,Hibiscus (Gurhal),0
+R4,Hinglish,sarso me mahu keet,bm25,3,10.151,Sarso ki fasal me madhumakkhi lagi hai eske liye kya kare ?,Mustard,0
+R4,Hinglish,sarso me mahu keet,bm25,4,10.0089,aam ke paodh me baor aate samy rog aur keet ke bachav ki jankari ?,Mango,0
+R4,Hinglish,sarso me mahu keet,bm25,5,8.3872,Farmer asked query about irrigation in sarso,Mustard,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,param2,1,0.8006,tamater me patti kali pad jati hai,Tomato,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,param2,2,0.7674,tamater me fruit Borers laga hai,Tomato,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,param2,3,0.7565,Tomato leaf drying,Tomato,1
+R5,Hinglish,tamatar ke paudhe sukh rahe,param2,4,0.7561,TOMATO FLOWERING,Tomato,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,param2,5,0.7518,TELL ME LEAF CURL IN TOMATO,Tomato,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,bm25,1,18.0256,SOYABEAN ME PAUDHE SOOKH RAHE HAI,Soybean (bhat),0
+R5,Hinglish,tamatar ke paudhe sukh rahe,bm25,2,14.2313,Dhaan ke daane safed ho rahe hai?,Paddy (Dhan),0
+R5,Hinglish,tamatar ke paudhe sukh rahe,bm25,3,13.7202,aam ke pend me fal nahi ban rahe hain,Mango,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,bm25,4,9.9185,bargad ka podha sukh raha hai ?,Sandal Wood,0
+R5,Hinglish,tamatar ke paudhe sukh rahe,bm25,5,8.7038,Jeevamrut ke Doge ki Matra ke bare me Jankari de ...?,Others,0
+R8,Hinglish,mirch ki patti mud rahi hai,param2,1,0.7441,chachida me patti pile pad rahe hai,Snake Gourd,0
+R8,Hinglish,mirch ki patti mud rahi hai,param2,2,0.7218,khad ki bajah se patti jhulas rahi hai,Cabbage,0
+R8,Hinglish,mirch ki patti mud rahi hai,param2,3,0.7117,Mite damage on chillies,Chillies,0
+R8,Hinglish,mirch ki patti mud rahi hai,param2,4,0.7067,tamater me patti kali pad jati hai,Tomato,0
+R8,Hinglish,mirch ki patti mud rahi hai,param2,5,0.7037,LEAF CURL IN CHILIES,Chillies,1
+R8,Hinglish,mirch ki patti mud rahi hai,bm25,1,26.827,khad ki bajah se patti jhulas rahi hai,Cabbage,0
+R8,Hinglish,mirch ki patti mud rahi hai,bm25,2,25.8762,aalu ki purani patti me baigni lal rang ki ho rahi hai,Potato,0
+R8,Hinglish,mirch ki patti mud rahi hai,bm25,3,22.4673,gehu me patti pad rahi hai,Wheat,0
+R8,Hinglish,mirch ki patti mud rahi hai,bm25,4,21.5979,gehu me patti pili pad rahi hai,Wheat,0
+R8,Hinglish,mirch ki patti mud rahi hai,bm25,5,21.5979,pyaj me patti safad ho rahi hai,Onion,0
+R9,Hinglish,bhains doodh kam de rahi,param2,1,0.6934,ek hafte ki bacchiya ko khooni dast ho rahe hai. Kya kare?,"Bovine(Cow,Buffalo)",0
+R9,Hinglish,bhains doodh kam de rahi,param2,2,0.6699,gay heat me aane ke baad rukti nahi hai,"Bovine(Cow,Buffalo)",0
+R9,Hinglish,bhains doodh kam de rahi,param2,3,0.6565,Query regarding blood tinge milk  production,"Bovine(Cow,Buffalo)",1
+R9,Hinglish,bhains doodh kam de rahi,param2,4,0.6552,pashu me gabhin karane ke baad rookti nahi hai,"Bovine(Cow,Buffalo)",0
+R9,Hinglish,bhains doodh kam de rahi,param2,5,0.654,milk reading variation,"Bovine(Cow,Buffalo)",1
+R9,Hinglish,bhains doodh kam de rahi,bm25,1,13.39,Sarso ki jad gal rahi roktham ke bare jankari de ?,Mustard,0
+R9,Hinglish,bhains doodh kam de rahi,bm25,2,10.1723,Information regarding Doodh Ganga Yojana  ?,Others,0
+R9,Hinglish,bhains doodh kam de rahi,bm25,3,8.1909,Waste De Composer Information ?,Others,0
+R9,Hinglish,bhains doodh kam de rahi,bm25,4,8.1271,Information regarding Dairy Venture Capital Fund (Doodh Ganga Yojna) ?,"Bovine(Cow,Buffalo)",0
+R9,Hinglish,bhains doodh kam de rahi,bm25,5,8.0145,gehu me patti pad rahi hai,Wheat,0
+R10,Hinglish,urea kitna dalna hai dhan me,param2,1,0.7319,ghau me urea ka chidkaw kitna kre...,Wheat,0
+R10,Hinglish,urea kitna dalna hai dhan me,param2,2,0.7246,urea ka spray kitne % ka kre,Wheat,0
+R10,Hinglish,urea kitna dalna hai dhan me,param2,3,0.7155,chari me urea ka kitna spray kare,fodder sorghum,0
+R10,Hinglish,urea kitna dalna hai dhan me,param2,4,0.6834,urea dose in spray,Wheat,0
+R10,Hinglish,urea kitna dalna hai dhan me,param2,5,0.6755,FARMER ASKED UREA DOSAGE IN PADDY CROP,Paddy (Dhan),1
+R10,Hinglish,urea kitna dalna hai dhan me,bm25,1,17.6727,ghau me urea ka chidkaw kitna kre...,Wheat,0
+R10,Hinglish,urea kitna dalna hai dhan me,bm25,2,17.0143,chari me urea ka kitna spray kare,fodder sorghum,0
+R10,Hinglish,urea kitna dalna hai dhan me,bm25,3,12.7428,dhan me stem borer laga hai,Paddy (Dhan),0
+R10,Hinglish,urea kitna dalna hai dhan me,bm25,4,11.8957,dhan me stem par dabbe ho rahe hai,Paddy (Dhan),0
+R10,Hinglish,urea kitna dalna hai dhan me,bm25,5,11.4802,ganne me corazan ka prayog kitna kare,Sugarcane (Noble Cane),0
+E1,English,my wheat crop leaves are turning yellow,param2,1,0.8925,Wheat leaf is yellowing?,Wheat,1
+E1,English,my wheat crop leaves are turning yellow,param2,2,0.8797,Regarding the yellowing of Wheat Leaves?,Wheat,1
+E1,English,my wheat crop leaves are turning yellow,param2,3,0.856,Information regarding the yellowing of leaves in wheat ?,Wheat,1
+E1,English,my wheat crop leaves are turning yellow,param2,4,0.8549,Information about yellowing of leaves in Wheat crop..?,Wheat,1
+E1,English,my wheat crop leaves are turning yellow,param2,5,0.8521,Information regarding how to control yellowness in lower leaves of wheat?,Wheat,1
+E1,English,my wheat crop leaves are turning yellow,bm25,1,21.9929,Leaves are turning yellow and drying up in Peas?,Pea (Vegetable),0
+E1,English,my wheat crop leaves are turning yellow,bm25,2,17.1762,Information about leaves turning yellow in paddy crop..?,Paddy (Dhan),0
+E1,English,my wheat crop leaves are turning yellow,bm25,3,15.818,"Wheat leaves are burning, tell the solution?",Wheat,0
+E1,English,my wheat crop leaves are turning yellow,bm25,4,15.5055,Information about control of leaves turning light yellow in paddy crop..?,Paddy (Dhan),0
+E1,English,my wheat crop leaves are turning yellow,bm25,5,15.0125,farmer wants to know why the leaves of the guava plant are turning red?,Guava,0
+E2,English,how to control whitefly in cotton,param2,1,0.8144,Information regarding control of whitefly in cotton ?,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,param2,2,0.7998,"Information regarding how to control white fly, thrips, jassid  in cotton?",Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,param2,3,0.7919,FARMER ASKED QUERY TO CONTROL  WHITEFLY IN COTTON,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,param2,4,0.7909,FARMER ASKED QUERY ON WHITEFLY MANAGEMENT IN COTTON?,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,param2,5,0.7861,WHITE FLY MANAGEMENT IN COTTON,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,bm25,1,15.398,FARMER ASKED QUERY TO CONTROL  WHITEFLY IN COTTON,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,bm25,2,14.0296,Information regarding control of whitefly in cotton ?,Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,bm25,3,13.1508,"Information regarding control of whitefly. Jassid, Thrips  in cotton ?",Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,bm25,4,12.6836,"Information regarding control of jassid , whitefly in cotton in  august -September ?",Cotton (Kapas),1
+E2,English,how to control whitefly in cotton,bm25,5,11.9846,Information regarding how to control thrips in cotton crop?,Cotton (Kapas),0
+E3,English,medicine for fruit borer in brinjal,param2,1,0.8425,control of fruit borer in brinjal crop?,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,param2,2,0.8137,farmer asked about prevention of fruit and shoot borer control in brinjal ?,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,param2,3,0.811,Information regarding control of fruit and shoot borer in Brinjal ?,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,param2,4,0.811,Asking about controlling of fruit and shoot borer in brinjal,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,param2,5,0.81,Farmer wants information regarding control of Fruit Borer attack in Brinjal?,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,bm25,1,15.2779,Fruit borer in brinjal,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,bm25,2,15.2779,Fruit borer in brinjal .,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,bm25,3,15.2779,Fruit borer in brinjal.,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,bm25,4,14.7175,Fruit & shoot Borer in brinjal,Brinjal,1
+E3,English,medicine for fruit borer in brinjal,bm25,5,14.7175,FRUIT BORER PROBLEM IN BRINJAL,Brinjal,1
+E4,English,best time to sow mustard,param2,1,0.8476,Information regarding sowing time of mustard?,Mustard,1
+E4,English,best time to sow mustard,param2,2,0.837,Farmer wants to know information about sowing time of mustard crop?,Mustard,1
+E4,English,best time to sow mustard,param2,3,0.8351,Information regarding sowing time for Mustard crop ?,Mustard,1
+E4,English,best time to sow mustard,param2,4,0.8323,Information regarding the sowing time of Mustard?,Mustard,1
+E4,English,best time to sow mustard,param2,5,0.8313,Farmer needs information regarding sowing time of mustard ?,Mustard,1
+E4,English,best time to sow mustard,bm25,1,11.8162,I want to aonla plating please suggest best time.,8105,0
+E4,English,best time to sow mustard,bm25,2,11.2665,REGARDING VARIETIES OF MUSTARD BEST SUITED FOR CULTIVATION UNDER TEMPERATE REGION?,Mustard,0
+E4,English,best time to sow mustard,bm25,3,11.2007,best sowing time   of maize,Maize (Makka),0
+E4,English,best time to sow mustard,bm25,4,11.2007,BEST SOWING TIME OF WHEAT INFORMATION,Wheat,0
+E4,English,best time to sow mustard,bm25,5,11.2007,farmer asked about best spraying time,Chillies,0
+E5,English,fungus spots on onion leaves,param2,1,0.7904,Leaf blight infection in onion,Onion,1
+E5,English,fungus spots on onion leaves,param2,2,0.7861,WANT TO KNOW ABOUT HOW TO CONTROL LEAF SPOT IN ONION,Onion,1
+E5,English,fungus spots on onion leaves,param2,3,0.7841,Information regarding the fungus problem in onion?,Onion,1
+E5,English,fungus spots on onion leaves,param2,4,0.7755,Leaf blight in Onion.,Onion,1
+E5,English,fungus spots on onion leaves,param2,5,0.7706,how to control fungal disease in Onion crop ?,Onion,1
+E5,English,fungus spots on onion leaves,bm25,1,12.2903,Information about the prevention of white spots on the leaves of chilli plant.?,Chillies,0
+E5,English,fungus spots on onion leaves,bm25,2,11.9236,regarding black spots in leaves of apple plant ?,Apple,0
+E5,English,fungus spots on onion leaves,bm25,3,11.9236,regarding brown spots in leaves of apple plants ?,Apple,0
+E5,English,fungus spots on onion leaves,bm25,4,11.7772,Regarding drying of onion leaves ?,Onion,0
+E5,English,fungus spots on onion leaves,bm25,5,11.3773,FARMER ASKED ABOUT ONION YELLOWING LEAVES ?,Onion,0
+E8,English,termites attacking sugarcane,param2,1,0.7863,Attack insect in sugarcane Plant ?,Sugarcane (Noble Cane),0
+E8,English,termites attacking sugarcane,param2,2,0.7496,SUGARCANE CROP AFFECTED BY TERMITE.,Sunnhemp (Patua),0
+E8,English,termites attacking sugarcane,param2,3,0.7439,Termite attack in Coconut,Coconut,0
+E8,English,termites attacking sugarcane,param2,4,0.7439,termite control in sugarcane?,Sugarcane (Noble Cane),1
+E8,English,termites attacking sugarcane,param2,5,0.7429,Insect problem in sugarcane?,Sugarcane (Noble Cane),0
+E8,English,termites attacking sugarcane,bm25,1,8.8147,Termites in drumstick,Drum Stick,0
+E8,English,termites attacking sugarcane,bm25,2,8.8147,TEMITES CONTROL OF TERMITES,Rose,0
+E8,English,termites attacking sugarcane,bm25,3,8.445,Lawn grass attacked with termites,Gerbera,0
+E8,English,termites attacking sugarcane,bm25,4,8.1051,Information regarding Control of termites ?,Bottle Gourd,0
+E8,English,termites attacking sugarcane,bm25,5,8.1051,Information regarding Control termites in tomato ?,Tomato,0
+E9,English,how much DAP per acre for wheat,param2,1,0.8163,information regarding application of DAP in wheat crop?,Wheat,1
+E9,English,how much DAP per acre for wheat,param2,2,0.8016,Information regarding use of DAP during wheat sowing ?,Wheat,1
+E9,English,how much DAP per acre for wheat,param2,3,0.788,REGARDING APPLICATION OF dap IN WHEAT CROP.,Wheat,1
+E9,English,how much DAP per acre for wheat,param2,4,0.7308,Information about treating wheat seeds with Nano DAP.?,Wheat,1
+E9,English,how much DAP per acre for wheat,param2,5,0.7305,Asked about DAP spray for paddy,Paddy (Dhan),0
+E9,English,how much DAP per acre for wheat,bm25,1,16.3879,The farmer was asking about the per acre of wheat,Wheat,0
+E9,English,how much DAP per acre for wheat,bm25,2,14.1647,Number of Yellow Cards per Acre,Others,0
+E9,English,how much DAP per acre for wheat,bm25,3,14.1647,Fertilizer dose in pumpkin  per acre -,Pumpkin,0
+E9,English,how much DAP per acre for wheat,bm25,4,14.1647,Fertilizer dose in brinjal per acre,Brinjal,0
+E9,English,how much DAP per acre for wheat,bm25,5,14.1647,zypmite fertilizer dose per acre,Paddy (Dhan),0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,param2,1,0.6748,Pink Boll worm in cotton,Cotton (Kapas),1
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,param2,2,0.6468,PINK BOLL WARM IN COTTON  MANAGEMENT,Cotton (Kapas),1
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,param2,3,0.6468,PINK BOLL WARM IN COTTON MANAGEMENT,Cotton (Kapas),1
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,param2,4,0.6458,Farmer asked pink ball warm control information of cotton crop,Cotton (Kapas),1
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,param2,5,0.6398,REDDENING ON COTTON ?,Cotton (Kapas),0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,bm25,3,0.0,information about banana plant availability,Banana,0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O1,Marathi*,कापसावर गुलाबी बोंडअळी आली आहे,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,param2,1,0.7882,Leaves are turning yellow and drying up in Peas?,Pea (Vegetable),0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,param2,2,0.7727,Farmer wants information about yellowing of leaves in soybean crop?,Soybean (bhat),1
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,param2,3,0.7645,Asked about rotting of roots and yellowing of leaves in pea,Pea (Vegetable),0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,param2,4,0.7598,pepper ash colouration on leaves,Pepper,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,param2,5,0.7591,YELLOWING OF  PADDY LEAF,Paddy (Dhan),0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,bm25,3,0.0,information about banana plant availability,Banana,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O2,Marathi*,सोयाबीनची पाने पिवळी पडत आहेत,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,param2,1,0.6973,CONTROL MEASURES OF LEAF CURL DISEASE,Chillies,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,param2,2,0.6945,Rhizome treatment in banana to control rhizome weevil and pseudostem weevil,Banana,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,param2,3,0.6907,asking for remedy for chilli bacterial blight and gundhi bug in paddy,Chillies,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,param2,4,0.6905,ASKING ABOUT THE CONTROL MEASURE TO CONTROL LEAF CURL DISEASE IN CHILLI,Chillies,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,param2,5,0.6873,For control fungal disease in cotton ?,Cotton (Kapas),0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,bm25,3,0.0,information about banana plant availability,Banana,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O3,Punjabi*,ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,param2,1,0.7683,How to prevent  fungus in paddy crop?,Paddy (Dhan),0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,param2,2,0.7598,--How to prevent spotted or pink bollworm or hairy bollworm in cotton?,Paddy (Dhan),0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,param2,3,0.7585,How to prevent spotted and pink bollworm or hairy bollworm (katra) in cotton?,Cotton (Kapas),0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,param2,4,0.758,ASKING ABOUT PREVENTIVE PLANT PROTECTION FOR MUSTARD .,Mustard,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,param2,5,0.7545,ASKING ABOUT PREVENTIVE MEASURE  OF STEM BORER IN PADDY,Paddy (Dhan),0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,bm25,3,0.0,information about banana plant availability,Banana,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O4,Punjabi*,ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,param2,1,0.7593,TELL ME DISEASE IN JACK FRUIT .,Jack Fruit,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,param2,2,0.7593,TELL ME FRUITS DISEASE IN MANGO .,Mango,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,param2,3,0.7567,query about  mango disease,Mango,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,param2,4,0.753,FARMER ASKED ABOUT FUNGAL INFECTION IN MANGO ?,Mango,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,param2,5,0.7523,REGARDING MOSAIC VIRUS INFESTATION IN BOTTLE GOURD,Bottle Gourd,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,bm25,3,0.0,information about banana plant availability,Banana,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O5,Gujarati*,મગફળીમાં ટીક્કા રોગ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O6,Gujarati*,કપાસમાં સફેદ માખી,param2,1,0.7788,FARMER ASKED ABOUT ATTACK OF WHITE FLY ON COTTON?,Cotton (Kapas),1
+O6,Gujarati*,કપાસમાં સફેદ માખી,param2,2,0.7776,FARMER ASKED QUERY TO CONTROL  WHITEFLY IN COTTON,Cotton (Kapas),1
+O6,Gujarati*,કપાસમાં સફેદ માખી,param2,3,0.7741,Information regarding control of whitefly in cotton ?,Cotton (Kapas),1
+O6,Gujarati*,કપાસમાં સફેદ માખી,param2,4,0.7719,WHITE FLY MANAGEMENT IN COTTON,Cotton (Kapas),1
+O6,Gujarati*,કપાસમાં સફેદ માખી,param2,5,0.7713,FARMER ASKED QUERY ON WHITE FLIES CONTROL IN COTTON CROP,Cotton (Kapas),0
+O6,Gujarati*,કપાસમાં સફેદ માખી,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O6,Gujarati*,કપાસમાં સફેદ માખી,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O6,Gujarati*,કપાસમાં સફેદ માખી,bm25,3,0.0,information about banana plant availability,Banana,0
+O6,Gujarati*,કપાસમાં સફેદ માખી,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O6,Gujarati*,કપાસમાં સફેદ માખી,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,param2,1,0.826,LEAF EATING CATERPILLAR MANAGEMENT IN G.NUT CROP,Groundnut (pea nut/mung phalli),0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,param2,2,0.8197,sucking pest in cotyon,Cotton (Kapas),0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,param2,3,0.8151,sucking pest in cotton management,Cotton (Kapas),0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,param2,4,0.8135,Rice earhead bug infestation in paddy,Paddy (Dhan),0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,param2,5,0.813,leaf eating insect in paddy crop,Paddy (Dhan),0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,bm25,3,0.0,information about banana plant availability,Banana,0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O7,Tamil*,நெல் பயிரில் குருத்துப் பூச்சி,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O9,Telugu*,మిరపలో ఆకు ముడత,param2,1,0.6915,BITTER GOURD LEAF CURL CHILLY LEAF CURL,Bitter Gourd,0
+O9,Telugu*,మిరపలో ఆకు ముడత,param2,2,0.6869,leafdrying in pulasan,Passion Fruit,0
+O9,Telugu*,మిరపలో ఆకు ముడత,param2,3,0.6829,pepper ash colouration on leaves,Pepper,0
+O9,Telugu*,మిరపలో ఆకు ముడత,param2,4,0.6803,Sarso ki fasal me madhumakkhi lagi hai eske liye kya kare ?,Mustard,0
+O9,Telugu*,మిరపలో ఆకు ముడత,param2,5,0.6791,chachida me patti pile pad rahe hai,Snake Gourd,0
+O9,Telugu*,మిరపలో ఆకు ముడత,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O9,Telugu*,మిరపలో ఆకు ముడత,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O9,Telugu*,మిరపలో ఆకు ముడత,bm25,3,0.0,information about banana plant availability,Banana,0
+O9,Telugu*,మిరపలో ఆకు ముడత,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O9,Telugu*,మిరపలో ఆకు ముడత,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,param2,1,0.7517,urea ka spray kitne % ka kre,Wheat,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,param2,2,0.7493,chari me urea ka kitna spray kare,fodder sorghum,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,param2,3,0.7322,urea dose in spray,Wheat,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,param2,4,0.7304,TELL ME DOSE OF THIO-UREA IN WHEAT,Wheat,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,param2,5,0.7262,urea dose in wheat crop?,Wheat,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,bm25,3,0.0,information about banana plant availability,Banana,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O10,Telugu*,వరిలో యూరియా ఎంత వేయాలి,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,param2,1,0.8008,TOMATO FLOWERING,Tomato,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,param2,2,0.7915,TOMATO DAMPING OFF,Tomato,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,param2,3,0.7821,"ASKING ABOUT WILTING, DRYING UP AND STEM ROT IN TOTAMTO SEEDLINGS",Tomato,1
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,param2,4,0.7807,tamater me patti kali pad jati hai,Tomato,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,param2,5,0.7807,tamater me fruit Borers laga hai,Tomato,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,bm25,3,0.0,information about banana plant availability,Banana,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O11,Kannada*,ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,param2,1,0.7328,TELL ME PEST CONTROL IN MAIZE ?,Maize (Makka),0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,param2,2,0.7289,To control of army worm,Maize (Makka),0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,param2,3,0.7253,TELL ME ABOUT INSECT CONTROL IN MAIZE ?,Maize (Makka),0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,param2,4,0.725,regarding control of insect in maize grains ?,Maize (Makka),0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,param2,5,0.7209,farmer asked query about control of borer in maize,Maize (Makka),0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,bm25,3,0.0,information about banana plant availability,Banana,0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O13,Bengali*,ধানে মাজরা পোকার ওষুধ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+O14,Bengali*,আলুর ধসা রোগ,param2,1,0.7545,Algal leaf spot in Guava,Guava,0
+O14,Bengali*,আলুর ধসা রোগ,param2,2,0.7542,TELL ME WILT DISEASE IN ARHAR,Pigeon pea (red gram/arhar/tur),0
+O14,Bengali*,আলুর ধসা রোগ,param2,3,0.7388,disease in potato....,Potato,0
+O14,Bengali*,আলুর ধসা রোগ,param2,4,0.7355,DISEASE RELATED TO PLANT DEVELOPMENT,Paddy (Dhan),0
+O14,Bengali*,আলুর ধসা রোগ,param2,5,0.7308,TELL ME KHERA DISEASE CONTROL OF PADDY,Paddy (Dhan),0
+O14,Bengali*,আলুর ধসা রোগ,bm25,1,0.0,Farmer wants information regarding control of root rot disease in pigeon pea ?,Brinjal,0
+O14,Bengali*,আলুর ধসা রোগ,bm25,2,0.0,regarding application of calcium fertilizer ?,Apple,0
+O14,Bengali*,আলুর ধসা রোগ,bm25,3,0.0,information about banana plant availability,Banana,0
+O14,Bengali*,আলুর ধসা রোগ,bm25,4,0.0,Information about Drying up Problem in Neem Plant..?,Neem,0
+O14,Bengali*,আলুর ধসা রোগ,bm25,5,0.0,Asking about control weed in sesame,Sesame (Gingelly/Til)/Sesamum,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,param2,1,0.641,Pradhan Mantri Kisan Samman Nidhi,,1
+H21,Hindi,पीएम किसान की किस्त नहीं आई,param2,2,0.6345,Namo Shetkari Mahasanman Nidhi Yojana,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,param2,3,0.6224,Pradhan Mantri Fasal Bima Yojna (PMFBY),,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,param2,4,0.619,Pradhan Mantri Kisan Maandhan Yojana,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,param2,5,0.5979,Payment Related to Wheat Procurement,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,bm25,2,0.0,Stand-Up India,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,bm25,4,0.0,Old Age Samman Allowance,,0
+H21,Hindi,पीएम किसान की किस्त नहीं आई,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,param2,1,0.6931,Farmers Accidental Insurance Scheme,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,param2,2,0.6902,Weather Based Crop Insurance Scheme,,1
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,param2,3,0.6602, Krishak Utpadak Kshati Sahayata Yojana,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,param2,4,0.6595,Gopinath Munde Shetkari Apghat Suraksha Sanugrah Audhan Yojana,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,param2,5,0.6579,Intensive Fisheries Development Programme - Subsidy on Insurance Premium for Shrimp Crop Insurance ,,1
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,bm25,1,15.7335,Tap Water Scheme (Nal Jal Yojana),,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,bm25,2,0.0,Mukhya Mantri Matritva Sahayata Yojana,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,bm25,3,0.0,Kisan Vikas Patra Scheme,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,bm25,4,0.0,Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond) ,,0
+H22,Hindi,फसल बीमा योजना में आवेदन कैसे करें,bm25,5,0.0,Paddy Transplantor Machine se Dhan Ropayee par Anudan,,0
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,param2,1,0.7133,Kisan Credit Card,,1
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,param2,2,0.6807,Kisan Credit Card (Pashupalan),,1
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,param2,3,0.6598,Kisan Credit Card Scheme for Fisheries- Chief Minister Fishermen Prosperity Scheme,,1
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,param2,4,0.6524,COP-34 Financial Assistance to Farmer for Interest Subvention (Kishan Credit Card Interest Asst.),,1
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,param2,5,0.6427,To Provide Interest Subvention to Fishermen of the State at the Rate of 4% to the Beneficiaries Kishan Credit Card,,1
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,bm25,2,0.0,Stand-Up India,,0
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,bm25,4,0.0,Old Age Samman Allowance,,0
+H23,Hindi,किसान क्रेडिट कार्ड कैसे बनवाएं,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,param2,1,0.7786,Solar Water Pumping System,,1
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,param2,2,0.7187,Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan Scheme For Farmers.,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,param2,3,0.7132,Saur Sujala Yojana,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,param2,4,0.7091,Scheme to Provide Financial Assistance to Purchase Solar Power Unit/Kit for Solar Fencing around the Farm,,1
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,param2,5,0.703,Assistance to General Farmers for Installation of Submersible / Centrifugal Motor Pumpsets With Accessories,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,bm25,1,7.8668,Tap Water Scheme (Nal Jal Yojana),,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,bm25,2,0.0,Mukhya Mantri Matritva Sahayata Yojana,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,bm25,3,0.0,Kisan Vikas Patra Scheme,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,bm25,4,0.0,Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond) ,,0
+H24,Hindi,सोलर पंप पर सब्सिडी मिलती है क्या,bm25,5,0.0,Paddy Transplantor Machine se Dhan Ropayee par Anudan,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,param2,1,0.7894,Drip Sanyantr,,1
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,param2,2,0.771,Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems,,1
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,param2,3,0.7614,Drip Irrigation Sprinkler,,1
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,param2,4,0.7393,Diggy,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,param2,5,0.7369,Sinchai Pipeline Karyakram,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,bm25,2,0.0,Stand-Up India,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,bm25,4,0.0,Old Age Samman Allowance,,0
+H25,Hindi,ड्रिप सिंचाई पर अनुदान,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+H26,Hindi,मिट्टी की जांच कहां कराएं,param2,1,0.6558,Soil Testing Laboratory,,1
+H26,Hindi,मिट्टी की जांच कहां कराएं,param2,2,0.5901,Soil Resource Management and Inputs Quality Control,,1
+H26,Hindi,मिट्टी की जांच कहां कराएं,param2,3,0.5812,RKVY Soil Health and Fertility Village level Soil Testing Lab,,1
+H26,Hindi,मिट्टी की जांच कहां कराएं,param2,4,0.538,RKVY Soil Health and Fertility - Soil Health Card,,1
+H26,Hindi,मिट्टी की जांच कहां कराएं,param2,5,0.5292,Distribution of Soil Health Card,,1
+H26,Hindi,मिट्टी की जांच कहां कराएं,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+H26,Hindi,मिट्टी की जांच कहां कराएं,bm25,2,0.0,Stand-Up India,,0
+H26,Hindi,मिट्टी की जांच कहां कराएं,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+H26,Hindi,मिट्टी की जांच कहां कराएं,bm25,4,0.0,Old Age Samman Allowance,,0
+H26,Hindi,मिट्टी की जांच कहां कराएं,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,param2,1,0.802,Assistance to Farmers to Purchase Heavy Farm Equipment (Tractor),,1
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,param2,2,0.7617,AGR-50 Scheme-Assistance To Purchase Tractors,,1
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,param2,3,0.757,Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase,,1
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,param2,4,0.7484,Assistance to Farmers for Mini Tractor and Power Tiller in Farm Mechanization Program,,1
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,param2,5,0.729,Scheme to Provide Financial Assistance to Farmers for Purchasing Sanedo Agricultural Equipment,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,bm25,2,0.0,Stand-Up India,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,bm25,4,0.0,Old Age Samman Allowance,,0
+H27,Hindi,ट्रैक्टर खरीदने के लिए सरकारी मदद,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+H28,Hindi,पशुपालन के लिए लोन योजना,param2,1,0.7879,Livestock Mission Scheme - Interest Payment on Loan,,1
+H28,Hindi,पशुपालन के लिए लोन योजना,param2,2,0.7626,Primary Cooperative Agriculture and Rural Development Bank: For Animal Husbandry,,1
+H28,Hindi,पशुपालन के लिए लोन योजना,param2,3,0.7574,Scheme For Subsidy On Interest For Establishment Of 1 To 20 Milch Animal Farm,,1
+H28,Hindi,पशुपालन के लिए लोन योजना,param2,4,0.7533,"Scheme for Providing Employment Opportunities by Establishing Piggery, Sheep and Goat Units (General)",,1
+H28,Hindi,पशुपालन के लिए लोन योजना,param2,5,0.7506,Scheme For Subsidy On Interest For Establishment Of 1 To 20 Milch Animal Farm For Scheduled Caste,,1
+H28,Hindi,पशुपालन के लिए लोन योजना,bm25,1,15.7335,Tap Water Scheme (Nal Jal Yojana),,0
+H28,Hindi,पशुपालन के लिए लोन योजना,bm25,2,0.0,Mukhya Mantri Matritva Sahayata Yojana,,0
+H28,Hindi,पशुपालन के लिए लोन योजना,bm25,3,0.0,Kisan Vikas Patra Scheme,,0
+H28,Hindi,पशुपालन के लिए लोन योजना,bm25,4,0.0,Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond) ,,0
+H28,Hindi,पशुपालन के लिए लोन योजना,bm25,5,0.0,Paddy Transplantor Machine se Dhan Ropayee par Anudan,,0
+H29,Hindi,छोटे किसान को पेंशन योजना,param2,1,0.7769,Chief Minister Small and Marginal Farmers Older Pension Scheme,,1
+H29,Hindi,छोटे किसान को पेंशन योजना,param2,2,0.7627,Pradhan Mantri Kisan Maandhan Yojana,,1
+H29,Hindi,छोटे किसान को पेंशन योजना,param2,3,0.7494,Suraksha Laghu Evan Simant Vriddhajan Krishak Samman Pension Yojana,,1
+H29,Hindi,छोटे किसान को पेंशन योजना,param2,4,0.7384,Farmer Pension Scheme,,1
+H29,Hindi,छोटे किसान को पेंशन योजना,param2,5,0.6992,Destitute Agricultural Labourers Pension Scheme,,1
+H29,Hindi,छोटे किसान को पेंशन योजना,bm25,1,15.7335,Tap Water Scheme (Nal Jal Yojana),,0
+H29,Hindi,छोटे किसान को पेंशन योजना,bm25,2,0.0,Mukhya Mantri Matritva Sahayata Yojana,,0
+H29,Hindi,छोटे किसान को पेंशन योजना,bm25,3,0.0,Kisan Vikas Patra Scheme,,0
+H29,Hindi,छोटे किसान को पेंशन योजना,bm25,4,0.0,Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond) ,,0
+H29,Hindi,छोटे किसान को पेंशन योजना,bm25,5,0.0,Paddy Transplantor Machine se Dhan Ropayee par Anudan,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,param2,1,0.6339,Pradhan Mantri Kisan Samman Nidhi,,1
+R6,Hinglish,pm kisan ka paisa nahi aaya,param2,2,0.6196,Namo Shetkari Mahasanman Nidhi Yojana,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,param2,3,0.5997,Pradhan Mantri Kisan Maandhan Yojana,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,param2,4,0.5919,Pradhan Mantri Fasal Bima Yojna (PMFBY),,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,param2,5,0.589,Chief Minister’s Krishi Samuh Yojana,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,bm25,1,14.5563,Namo Shetkari Mahasanman Nidhi Yojana,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,bm25,2,11.8426,Kisan Suryoday Yojana (KSY),,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,bm25,3,10.7478,Pradhan Mantri Matsya Kisan Samridhi Sah-yojana (PM-MKSSY): COMPONENT 1A: Formalization of Fisheries Sector and Facilitating Access of Fisheries Microenterprises to Government of India Programs for Working Capital Financing,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,bm25,4,10.2573,Pradhan Mantri Kisan Urja Suraksha Evam Utthaan Mahabhiyan Yojana (PM-KUSUM) - Uttarakhand,,0
+R6,Hinglish,pm kisan ka paisa nahi aaya,bm25,5,10.1493,Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan Scheme For Farmers.,,0
+R7,Hinglish,fasal bima kaise kare,param2,1,0.6269,Fasal Pradarshan,,0
+R7,Hinglish,fasal bima kaise kare,param2,2,0.6059,Pradhan Mantri Fasal Bima Yojna (PMFBY),,1
+R7,Hinglish,fasal bima kaise kare,param2,3,0.5991,Bihar Rajya Fasal Sahayata Yojna,,0
+R7,Hinglish,fasal bima kaise kare,param2,4,0.5866,Beej Masaale Ki Yojana,,0
+R7,Hinglish,fasal bima kaise kare,param2,5,0.5822,Naye Fal Bagicho Ki Sthapana,,0
+R7,Hinglish,fasal bima kaise kare,bm25,1,13.3301,Pradhan Mantri Fasal Bima Yojna (PMFBY),,1
+R7,Hinglish,fasal bima kaise kare,bm25,2,7.5478,Mukhmantri Sehat Bima Yojana,,0
+R7,Hinglish,fasal bima kaise kare,bm25,3,7.4062,Rythu Bima Scheme,,0
+R7,Hinglish,fasal bima kaise kare,bm25,4,6.9779,Satat Jeevikoparjan Yojana (SJY),,0
+R7,Hinglish,fasal bima kaise kare,bm25,5,6.8906,Madhya Pradesh Fasal Vividhikaran (Crop Diversification) Encouragement Scheme,,0
+E6,English,subsidy for drip irrigation,param2,1,0.8035,Drip Sanyantr,,1
+E6,English,subsidy for drip irrigation,param2,2,0.7797,Drip Irrigation Sprinkler,,1
+E6,English,subsidy for drip irrigation,param2,3,0.7736,Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems,,1
+E6,English,subsidy for drip irrigation,param2,4,0.7246,Diggy,,0
+E6,English,subsidy for drip irrigation,param2,5,0.7166,Construction of Water Storage Tanks for Drip Irrigation,,1
+E6,English,subsidy for drip irrigation,bm25,1,15.1922,Drip Irrigation Sprinkler,,1
+E6,English,subsidy for drip irrigation,bm25,2,14.9961,Construction of Water Storage Tanks for Drip Irrigation,,1
+E6,English,subsidy for drip irrigation,bm25,3,14.7259,National Mission on Edible Oil- Oil Palm: Drip Irrigation,,1
+E6,English,subsidy for drip irrigation,bm25,4,13.5127,Drip Sanyantr,,1
+E6,English,subsidy for drip irrigation,bm25,5,13.3526,Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems,,1
+E7,English,loan for buying a tractor,param2,1,0.7294,Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase,,1
+E7,English,loan for buying a tractor,param2,2,0.7035,Assistance to Farmers to Purchase Heavy Farm Equipment (Tractor),,1
+E7,English,loan for buying a tractor,param2,3,0.6502,Scheme for Purchase of Paddy Harvesting Machine,,1
+E7,English,loan for buying a tractor,param2,4,0.6447,AGR-50 Scheme-Assistance To Purchase Tractors,,1
+E7,English,loan for buying a tractor,param2,5,0.6368,Primary Cooperative Agriculture and Rural Development Bank: For Power Tiller,,0
+E7,English,loan for buying a tractor,bm25,1,13.3526,AGR-50 Scheme-Assistance To Purchase Tractors,,1
+E7,English,loan for buying a tractor,bm25,2,12.721,Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase,,1
+E7,English,loan for buying a tractor,bm25,3,10.6824,Scheme for Purchase of Paddy Harvesting Machine,,1
+E7,English,loan for buying a tractor,bm25,4,8.5843,Distribution Of Tractor Unit Under CMSGUY,,1
+E7,English,loan for buying a tractor,bm25,5,8.0882,Atma Nirbhar Bagwani Yojana,,0
+E10,English,crop insurance claim process,param2,1,0.6835,Weather Based Crop Insurance Scheme,,1
+E10,English,crop insurance claim process,param2,2,0.6682,National Agriculture Insurance Scheme,,0
+E10,English,crop insurance claim process,param2,3,0.6603,Crop Input Subsidy to the Farmers for Crop Loss Due to Natural Calamities,,0
+E10,English,crop insurance claim process,param2,4,0.6483, Krishak Utpadak Kshati Sahayata Yojana,,0
+E10,English,crop insurance claim process,param2,5,0.6451,Farmers Accidental Insurance Scheme,,0
+E10,English,crop insurance claim process,bm25,1,19.1485,National Agriculture Insurance Scheme,,0
+E10,English,crop insurance claim process,bm25,2,14.3667,Rythu Bima Scheme,,0
+E10,English,crop insurance claim process,bm25,3,13.215,Group Accident Insurance Scheme under PMMSY: Permanent Partial Disability Gujarat,,0
+E10,English,crop insurance claim process,bm25,4,13.2038,Group Accident Insurance Scheme under PMMSY: Medical Treatment - Gujarat,,0
+E10,English,crop insurance claim process,bm25,5,11.4018,Group Accident Insurance Scheme under PMMSY: Accidental death or Permanent Total Disability Gujarat,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,param2,1,0.5814,Pradhan Mantri Kisan Samman Nidhi,,1
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,param2,2,0.5503,Namo Shetkari Mahasanman Nidhi Yojana,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,param2,3,0.5497,Kisan Vikas Patra Scheme,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,param2,4,0.5458,Pradhan Mantri Garib Kalyan Anna Yojana,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,param2,5,0.5442,Pradhan Mantri Kisan Maandhan Yojana,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,bm25,2,0.0,Stand-Up India,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,bm25,4,0.0,Old Age Samman Allowance,,0
+O8,Tamil*,பிரதமர் கிசான் தவணை வரவில்லை,bm25,5,0.0,Krishak Bakri Palan Yojna,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,param2,1,0.7339,Drip Sanyantr,,1
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,param2,2,0.7307,Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems,,1
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,param2,3,0.72,Solar Water Pumping System,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,param2,4,0.7198,Sinchai Pipeline Karyakram,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,param2,5,0.7022,Fawara Sanyantra,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,bm25,1,0.0,Post Matric Scholarship Students With Disabilities,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,bm25,2,0.0,Stand-Up India,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,bm25,3,0.0,Skilled Youth Startup Scheme,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,bm25,4,0.0,Old Age Samman Allowance,,0
+O12,Kannada*,ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ,bm25,5,0.0,Krishak Bakri Palan Yojna,,0

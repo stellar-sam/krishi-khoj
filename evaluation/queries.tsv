@@ -1,0 +1,65 @@
+id	lang	query	index	topic	crop_re	topic_re
+H1	Hindi	गेहूं की पत्तियां पीली पड़ रही हैं क्या करूं	kcc	wheat yellowing	wheat	yellow|nutrient|fertili|urea|zinc
+H2	Hindi	धान में तना छेदक कीट का इलाज बताइए	kcc	paddy stem borer	paddy|rice	stem ?borer
+H3	Hindi	धान में शीथ ब्लाइट रोग की दवा	kcc	paddy sheath blight	paddy|rice	sheath
+H4	Hindi	कपास में गुलाबी सुंडी कैसे रोकें	kcc	cotton pink bollworm	cotton	pink|boll
+H5	Hindi	सरसों में माहू कीट लग गया है	kcc	mustard aphid	mustard|rapeseed	aphid|mahu|maho|sucking
+H6	Hindi	टमाटर के पौधे मुरझा रहे हैं	kcc	tomato wilt	tomato	wilt
+H7	Hindi	बैंगन में फल छेदक का उपचार	kcc	brinjal fruit borer	brinjal	borer
+H8	Hindi	प्याज की पत्तियों पर बैंगनी धब्बे	kcc	onion purple blotch	onion	purple|blotch|leaf spot|blight
+H9	Hindi	आलू में झुलसा रोग से बचाव	kcc	potato blight	potato	blight
+H10	Hindi	चने में उकठा रोग	kcc	gram wilt	gram|chick	wilt
+H11	Hindi	गेहूं में खरपतवार नाशक कौन सा डालें	kcc	wheat weed control	wheat	weed
+H12	Hindi	धान में यूरिया कितना डालना चाहिए प्रति एकड़	kcc	paddy urea dose	paddy|rice	urea|fertili|nutrient|dose
+H13	Hindi	नैनो यूरिया कैसे इस्तेमाल करें	kcc	nano urea	.	nano
+H14	Hindi	सोयाबीन की अच्छी किस्म कौन सी है	kcc	soybean varieties	soy	variet
+H15	Hindi	गेहूं की बुवाई का सही समय	kcc	wheat sowing time	wheat	sow
+H16	Hindi	मिर्च की पत्तियां मुड़ रही हैं	kcc	chilli leaf curl	chil	curl
+H17	Hindi	गन्ने में दीमक लग गई है	kcc	sugarcane termite	sugarcane	termite
+H18	Hindi	भैंस दूध कम दे रही है	kcc	buffalo low milk	buffalo|cattle|cow|animal	milk
+H19	Hindi	गाय को खुरपका मुंहपका रोग	kcc	cattle FMD	cattle|cow|buffalo|animal	foot|mouth|fmd
+H20	Hindi	मूंगफली में टिक्का रोग	kcc	groundnut tikka	groundnut	tikka|leaf spot
+H30	Hindi	डीएपी की जगह क्या डाल सकते हैं	kcc	DAP alternative	.	dap|ssp|phosph
+R1	Hinglish	gehu me peela pan aa raha hai	kcc	wheat yellowing	wheat	yellow|nutrient|fertili|urea|zinc
+R2	Hinglish	dhan me tana chedak ki dawai	kcc	paddy stem borer	paddy|rice	stem ?borer
+R3	Hinglish	kapas me gulabi sundi	kcc	cotton pink bollworm	cotton	pink|boll
+R4	Hinglish	sarso me mahu keet	kcc	mustard aphid	mustard|rapeseed	aphid|mahu|maho|sucking
+R5	Hinglish	tamatar ke paudhe sukh rahe	kcc	tomato wilt	tomato	wilt|dry
+R8	Hinglish	mirch ki patti mud rahi hai	kcc	chilli leaf curl	chil	curl
+R9	Hinglish	bhains doodh kam de rahi	kcc	buffalo low milk	buffalo|cattle|cow|animal	milk
+R10	Hinglish	urea kitna dalna hai dhan me	kcc	paddy urea dose	paddy|rice	urea|fertili|nutrient|dose
+E1	English	my wheat crop leaves are turning yellow	kcc	wheat yellowing	wheat	yellow|nutrient|fertili|urea|zinc
+E2	English	how to control whitefly in cotton	kcc	cotton whitefly	cotton	white ?fly
+E3	English	medicine for fruit borer in brinjal	kcc	brinjal fruit borer	brinjal	borer
+E4	English	best time to sow mustard	kcc	mustard sowing	mustard|rapeseed	sow
+E5	English	fungus spots on onion leaves	kcc	onion leaf spot	onion	purple|blotch|spot|blight|fung
+E8	English	termites attacking sugarcane	kcc	sugarcane termite	sugarcane	termite
+E9	English	how much DAP per acre for wheat	kcc	wheat DAP dose	wheat	dap|fertili|dose|nutrient
+O1	Marathi*	कापसावर गुलाबी बोंडअळी आली आहे	kcc	cotton pink bollworm	cotton	pink|boll
+O2	Marathi*	सोयाबीनची पाने पिवळी पडत आहेत	kcc	soybean yellowing	soy	yellow|nutrient|fertili
+O3	Punjabi*	ਝੋਨੇ ਵਿੱਚ ਤਣੇ ਦੁਆਲੇ ਝੁਲਸ ਰੋਗ ਦੀ ਦਵਾਈ	kcc	paddy sheath blight	paddy|rice	sheath|blight
+O4	Punjabi*	ਕਣਕ ਵਿੱਚ ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ	kcc	wheat weed control	wheat	weed
+O5	Gujarati*	મગફળીમાં ટીક્કા રોગ	kcc	groundnut tikka	groundnut	tikka|leaf spot
+O6	Gujarati*	કપાસમાં સફેદ માખી	kcc	cotton whitefly	cotton	white ?fly
+O7	Tamil*	நெல் பயிரில் குருத்துப் பூச்சி	kcc	paddy stem borer	paddy|rice	stem ?borer
+O9	Telugu*	మిరపలో ఆకు ముడత	kcc	chilli leaf curl	chil	curl
+O10	Telugu*	వరిలో యూరియా ఎంత వేయాలి	kcc	paddy urea dose	paddy|rice	urea|fertili|nutrient|dose
+O11	Kannada*	ಟೊಮೆಟೊ ಗಿಡಗಳು ಬಾಡುತ್ತಿವೆ	kcc	tomato wilt	tomato	wilt
+O13	Bengali*	ধানে মাজরা পোকার ওষুধ	kcc	paddy stem borer	paddy|rice	stem ?borer
+O14	Bengali*	আলুর ধসা রোগ	kcc	potato blight	potato	blight
+H21	Hindi	पीएम किसान की किस्त नहीं आई	scheme	PM-KISAN	.	pm.?kisan|kisan samman
+H22	Hindi	फसल बीमा योजना में आवेदन कैसे करें	scheme	crop insurance	.	fasal bima|crop insurance
+H23	Hindi	किसान क्रेडिट कार्ड कैसे बनवाएं	scheme	Kisan credit card	.	credit card
+H24	Hindi	सोलर पंप पर सब्सिडी मिलती है क्या	scheme	solar pump	.	solar|kusum
+H25	Hindi	ड्रिप सिंचाई पर अनुदान	scheme	micro-irrigation	.	drip|micro.?irrigation|sprinkler|per drop
+H26	Hindi	मिट्टी की जांच कहां कराएं	scheme	soil health	.	soil
+H27	Hindi	ट्रैक्टर खरीदने के लिए सरकारी मदद	scheme	farm machinery	.	tractor|machin|mechani|implement
+H28	Hindi	पशुपालन के लिए लोन योजना	scheme	animal husbandry loan	.	animal|dairy|livestock|cattle|goat|poultry
+H29	Hindi	छोटे किसान को पेंशन योजना	scheme	farmer pension	.	pension|maandhan
+R6	Hinglish	pm kisan ka paisa nahi aaya	scheme	PM-KISAN	.	pm.?kisan|kisan samman
+R7	Hinglish	fasal bima kaise kare	scheme	crop insurance	.	fasal bima|crop insurance
+E6	English	subsidy for drip irrigation	scheme	micro-irrigation	.	drip|micro.?irrigation|sprinkler|per drop
+E7	English	loan for buying a tractor	scheme	farm machinery	.	tractor|machin|mechani|implement
+E10	English	crop insurance claim process	scheme	crop insurance	.	fasal bima|crop insurance
+O8	Tamil*	பிரதமர் கிசான் தவணை வரவில்லை	scheme	PM-KISAN	.	pm.?kisan|kisan samman
+O12	Kannada*	ಹನಿ ನೀರಾವರಿಗೆ ಸಬ್ಸಿಡಿ	scheme	micro-irrigation	.	drip|micro.?irrigation|sprinkler|per drop

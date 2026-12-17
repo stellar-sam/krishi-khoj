@@ -1,0 +1,11 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+build_index.log
+cache/
+*.pdf
+*.log
+scripts/peek.py
